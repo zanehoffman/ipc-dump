@@ -1,0 +1,33 @@
+# Build output
+/build/
+/build-*/
+/ipc-dump
+/uds-test-server
+/uds-test-client
+*.o
+*.a
+*.so
+*.so.*
+
+# Test and capture artifacts
+*.pcap
+*.log
+dist/
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Local env files
+.env
+
+# Python cache from vendored dependencies
+__pycache__/
+*.pyc
+
+# Temporary files
+tmp/
+.tmp/
